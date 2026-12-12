@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sean M. Allen | Leadership Speaker & Entrepreneur</title>
+<meta name="description" content="Book Sean M. Allen for leadership summits, entrepreneurship keynotes, workshops, coaching and consulting.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+:root { --gold:#e6be82; --ink:#060f1d; --line:#ffffff24; --soft:#bdc8d8; --pad:max(6vw,(100vw - 1280px)/2)}
+
+* { box-sizing:border-box}
+html { scroll-behavior:smooth; scroll-padding-top:80px}
+body { margin:0; background:var(--ink); color:#faf7ef; font:16px/1.6 Arial,sans-serif}
+a,button { color:inherit; text-decoration:none; cursor:pointer}
+button,input,select,textarea { font:inherit; color:inherit; background:none; border:0}
+a:hover,nav a.active,em,small,i,.num { color:var(--gold)}
+header,footer,.row,nav,.actions,.brand { display:flex; align-items:center; gap:24px; flex-wrap:wrap}
+header,footer,.row { justify-content:space-between}
+header { position:sticky; top:0; z-index:5; padding:15px var(--pad); background:#060f1df2; backdrop-filter:blur(16px); border-bottom:1px solid var(--line)}
+nav { font-size:14px; gap:30px}
+.brand { gap:14px; font:bold 17px Arial; letter-spacing:2px}
+.mark { font:italic 35px Georgia; letter-spacing:-5px; color:var(--gold); padding-right:16px; border-right:1px solid #e6be8255}
+.btn { display:inline-flex; justify-content:center; align-items:center; gap:23px; border:1px solid var(--gold); background:var(--gold); color:var(--ink); padding:14px 23px; font:bold 14px Arial; border-radius:5px; transition:.3s}
+.btn:hover { color:var(--ink); background:#ffe2af; transform:translateY(-3px)}
+header .btn { background:none; color:var(--gold); padding:11px 18px}
+.menu { display:none}
+
+section,footer { padding:90px var(--pad); border-bottom:1px solid var(--line)}
+section:nth-child(even) { background:#0b182a}
+#home { isolation:isolate; position:relative; overflow:hidden; min-height:clamp(620px,81svh,880px); display:flex; flex-direction:column; align-items:flex-start; justify-content:center; background:radial-gradient(ellipse at 85% 50%,#123665,transparent 53%),linear-gradient(120deg,#040b16,#081932)}
+canvas { position:absolute; inset:0; width:100%; height:100%; z-index:-1}
+small { font:bold 11px/1.6 Arial; letter-spacing:2.6px; text-transform:uppercase; display:block}
+small:before { content:''; display:inline-block; width:35px; border-top:1px solid; vertical-align:middle; margin-right:14px}
+
+h1,h2,h3,blockquote { font:normal clamp(39px,4.6vw,72px)/1.07 Georgia; margin:20px 0; letter-spacing:-.04em}
+h1 { font-size:clamp(60px,7.15vw,112px); line-height:1.01; margin:27px 0 14px; animation:rise .9s both}
+h3 { font-size:29px; letter-spacing:-.02em}
+p { color:var(--soft); max-width:63ch}
+#home p { font-size:clamp(17px,1.4vw,21px); max-width:46ch; margin:12px 0 32px}
+.link { border-bottom:1px solid #e6be8288; padding:9px 0; font-weight:bold; font-size:14px}
+.actions { gap:25px}
+#type { white-space:nowrap}
+#type:after { content:''; border-right:2px solid; animation:blink 1s infinite; margin-left:6px}
+@keyframes blink { 50% { opacity:0}
+}
+@keyframes rise { from { opacity:0; transform:translateY(22px)}
+}
+
+.split,.grid,.stats,form { display:grid; gap:20px; grid-template-columns:repeat(3,minmax(0,1fr))}
+.split { grid-template-columns:4fr 6fr; gap:7vw; align-items:center}
+.portrait { aspect-ratio:4/5; display:grid; place-content:center; text-align:center; background:repeating-radial-gradient(circle at 50% 52%,transparent 0 17px,#edc58826 18px,transparent 19px),radial-gradient(circle,#23518a,#081427 69%); border-radius:50% 50% 5px 5px; border:1px solid #d4af7380}
+.portrait b { font:italic 9vw Georgia; color:var(--gold); letter-spacing:-.1em}
+.portrait span { letter-spacing:3px; font-size:11px}
+details { border-top:1px solid var(--line); padding:16px 0}
+summary { cursor:pointer; color:var(--gold)}
+.grid,.stats { margin-top:40px}
+.card,form,dialog { border:1px solid var(--line); border-radius:12px; background:linear-gradient(135deg,#ffffff09,#4589ff08); padding:30px; transition:.35s; text-align:left}
+.card:hover { border-color:var(--gold); transform:translateY(-5px)}
+.card i { font-size:24px}
+.card a { color:var(--gold); font-size:14px}
+.num { font:54px Georgia; display:block}
+.stats>div { border-left:1px solid var(--gold); padding-left:20px}
+#voices { text-align:center}
+blockquote { font-size:clamp(25px,3vw,42px); max-width:800px; margin:32px auto}
+.round { border-radius:50%; border:1px solid var(--line); width:46px; height:46px; margin:15px 7px}
+.round:hover { border-color:var(--gold)}
+.swiper { overflow:hidden}
+.swiper-wrapper { display:flex}
+.swiper-slide { flex:0 0 100%; height:auto}
+.poster { display:flex; flex-direction:column; justify-content:space-between; aspect-ratio:1.1; background:repeating-radial-gradient(ellipse at 110% 0,transparent 0 10px,#ebc89242 11px,transparent 12px),linear-gradient(30deg,#061122 25%,#285794)}
+.poster:nth-child(2) { background:repeating-linear-gradient(125deg,#ffffff0a 0 1px,transparent 2px 12px),linear-gradient(35deg,#100e11,#80592d)}
+.poster:nth-child(3) { background:repeating-radial-gradient(circle at 95% 15%,transparent 0 19px,#73abff42 20px,transparent 21px),#0b2544}
+.poster strong { font:36px Georgia}
+.poster span { font-size:14px}
+dialog { background:#102039; color:white; width:min(520px,92vw)}
+dialog::backdrop { background:#010713cc}
+#contact { align-items:start; gap:4vw}
+form { grid-template-columns:1fr 1fr}
+label,form p { font-size:14px}
+input,select,textarea { display:block; width:100%; min-width:0; border:1px solid var(--line); border-radius:4px; margin-top:6px; background:#071323; padding:11px; color-scheme:dark}
+.wide { grid-column:1/-1}
+form p { margin:0}
+.social { display:flex; gap:18px; flex-wrap:wrap; margin:25px 0}
+.social i { margin-right:6px}
+footer { padding-block:36px; font-size:14px}
+footer div { display:flex; gap:18px; flex-wrap:wrap}
+
+@media(max-width:940px) { nav { display:none; position:absolute; top:100%; left:0; width:100%; padding:26px; background:var(--ink)}
+nav.open { display:flex; flex-direction:column}
+.menu { display:block; font-size:24px}
+header .btn { margin-left:auto}
+.split,.grid { grid-template-columns:1fr}
+.portrait { max-width:350px; width:100%; margin:auto}
+.portrait b { font-size:110px}
+.poster { aspect-ratio:auto; min-height:260px}
+.grid { gap:16px}
+#home p { max-width:55%}
+}
+
+@media(max-width:680px) { header { gap:8px; padding-block:12px}
+.brand { font-size:13px; gap:9px}
+.mark { font-size:28px; padding-right:10px}
+header .btn { font-size:12px; padding:10px; gap:5px}
+section { padding-block:60px}
+#home { min-height:690px; padding:68px var(--pad) 210px; justify-content:flex-start}
+h1 { font-size:10.65vw}
+#home p { max-width:100%}
+small { font-size:10px; letter-spacing:1.6px}
+.actions { gap:14px}
+.btn { padding:14px; gap:9px}
+.link { font-size:13px}
+.stats { grid-template-columns:1fr}
+.num { font-size:40px}
+form { grid-template-columns:1fr; padding:18px}
+.card { padding:24px}
+input,select,textarea { font-size:16px}
+}
+
+@media(max-width:380px) { .brand { letter-spacing:1px}
+header .btn { padding:8px}
+h1 { font-size:10vw}
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto}
+* { animation:none!important; transition:none!important}
+}
+
+#impact>p { font-size:19px}
+h3.sub { font-size:clamp(32px,4vw,50px); margin:68px 0 28px}
+.events { list-style:none; padding:0}
+.events li { display:grid; grid-template-columns:125px 1fr; gap:12px; border-top:1px solid var(--line); padding:18px 0}
+.events span { display:block; color:var(--soft); font-size:15px}
+.events b,.press .link { color:var(--gold); font-size:14px}
+.press { grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); margin:0 0 32px}
+@media(max-width:600px) { .events li { grid-template-columns:1fr; gap:5px}
+}
+
+@media(min-width:941px) { .stats { grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:380px) { header .brand { font-size:11px; gap:5px; letter-spacing:.5px}
+}
+.practice { margin-top:36px; background:linear-gradient(115deg,#112948,#071525); padding:clamp(22px,4vw,56px)}
+.practice h3 { font-size:clamp(28px,3.3vw,48px); max-width:28ch}
+.examples { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:26px; margin:30px 0}
+.examples>div { border-top:1px solid var(--line); padding-top:20px}
+.examples strong { font:26px Georgia; color:var(--gold)}
+.practice .btn { color:var(--ink)}
+.practice .link { display:inline-block}
+.stage-photo { margin:0}
+.stage-photo img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:41% center; border:1px solid #e6be8277; border-radius:12px}
+.stage-photo figcaption { color:var(--gold); font-size:13px; letter-spacing:.5px; margin-top:12px}
+@media(max-width:940px) { .stage-photo img { aspect-ratio:auto}
+}
+#home { background:#060f1d}
+.hero-photo,#home:before { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:95% 22%; z-index:-2}
+#home:before { content:""; z-index:-1; background:linear-gradient(90deg,#040d1afa 0%,#061427db 34%,#07162d87 59%,transparent 80%),linear-gradient(0deg,#060f1dbb,transparent 25%)}
+
+@media(max-width:940px) { #home { min-height:0; padding:50px var(--pad) 0}
+#home p { max-width:46ch}
+.hero-photo { order:5; position:relative; z-index:0; width:100vw; height:auto; margin:24px 0 0 calc(-1 * var(--pad)); mask-image:linear-gradient(transparent,#000 10%)}
+#home:before { display:none}
+}
+#voices { display:grid; grid-template-columns:34% minmax(0,1fr); align-items:center; gap:5vw}
+.room { width:100%; height:auto; display:block; border-radius:12px; border:1px solid #e6be8277}
+.quotes { min-width:0}
+.quotes blockquote { line-height:1.2; font-size:clamp(24px,2.45vw,38px)}
+@media(max-width:760px) { #voices { grid-template-columns:100%; gap:30px}
+.room { max-width:360px; margin:auto; aspect-ratio:5/4; object-fit:cover; object-position:50% 14%}
+}
+.auditorium { display:block; width:100%; height:auto; aspect-ratio:2/1; object-fit:cover; object-position:center 20%; margin-top:36px; border:1px solid #e6be8277; border-radius:12px}
+@media(max-width:680px) { .auditorium { aspect-ratio:auto}
+}
+
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home">
+<span class="mark">SA</span> SEAN M. ALLEN</a>
+<nav id="nav">
+<a href="#about">About</a>
+<a href="#services">Engagements</a>
+<a href="#impact">Why Sean</a>
+<a href="#gallery">On stage</a>
+</nav>
+<a class="btn" href="#contact">Book Sean ↗</a>
+<button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</header>
+<main>
+<section id="home">
+<img class="hero-photo" alt="Sean M. Allen in a blue suit addressing an auditorium audience" fetchpriority="high" width="2047" height="1365" src="Sean_EXPGPS_32 (1).jpg">
+<small>Keynote speaker · Executive · Entrepreneur</small>
+<h1>Where Leadership<br>Meets <em id="type">Real Life.</em>
+</h1>
+<p>I’m Sean M. Allen. I help leaders navigate change, build stronger teams and make the leap into business ownership.</p>
+<div class="actions">
+<a class="btn" href="#contact">Book Sean to Speak <span>↗</span>
+</a>
+<a class="link" href="#services">Explore engagements ↓</a>
+</div>
+</section>
+<section id="about" class="split">
+<figure class="stage-photo">
+<img width="2047" height="1365" alt="Sean M. Allen speaking into a handheld microphone on stage at the Human Intelligence Festival" src="018A8251.jpg">
+<figcaption>Festival Catalyst · Human Intelligence Festival</figcaption>
+</figure>
+<div>
+<small>Meet Sean M. Allen</small>
+<h2>What the textbook<br>
+<em>left out.</em>
+</h2>
+<p>In business school, I kept noticing the distance between how organizations were supposed to work and how people actually got things done. I wanted to help teams close that gap.</p>
+<p>In 2011, I moved to Los Angeles for my first job. I couldn’t afford housing, so I lived in my car for a month until a friend took me in. Two years later, my best friend and I started DAS Estates to help others find stable housing.</p>
+<details>
+<summary>Age 30 &nbsp; / &nbsp; A $34,000 wake-up call</summary>
+<p>As my income grew, so did my spending. Facing $34,000 in debt, I committed to changing my habits and building lasting wealth. That decision led to The Real Goalsetter, where I helped others set goals and explore real estate investing.</p>
+</details>
+<details>
+<summary>2023 &nbsp; / &nbsp; Left Corporate America</summary>
+<p>I went into consulting full time. The work taught me how to run a business and forced me to ask how much time I wanted to protect for my family.</p>
+</details>
+<details>
+<summary>2025 &nbsp; / &nbsp; Buying a business</summary>
+<p>I became a co-owner of Argos Engineers through entrepreneurship through acquisition. As COO, I work through the same questions I bring to the stage. How do you lead through uncertainty? How do you earn trust when you take over a team?</p>
+</details>
+</div>
+</section>
+<section id="services">
+<small>Work with Sean</small>
+<h2>Choose your <em>engagement.</em>
+</h2>
+<p>I tailor each session to the decisions your audience faces. For a leadership summit, we might explore how to earn trust during a transition. In a follow-up workshop, teams can map out their first conversations.</p>
+<div class="grid" id="offers">
+</div>
+</section>
+<section id="impact">
+<small>Leadership in practice</small>
+<h2>Why <em>Sean M. Allen?</em>
+</h2>
+<p>What happens when you buy a business and inherit a team that already knows how to do the work? As COO and co-owner of Argos Engineers, I bring that question to the stage. We explore what to change, what to protect and who to listen to first.</p>
+<div class="stats">
+<div>
+<span class="num">40+</span>Speaking engagements · 2019–2026</div>
+<div>
+<span class="num">125</span>Attendees at the LARC keynote</div>
+<div>
+<span class="num">3</span>PMI Great Lakes engagements</div>
+<div>
+<span class="num">13+</span>Years in entrepreneurship</div>
+</div>
+<div class="grid">
+<article class="card">
+<i class="fa-solid fa-briefcase">
+</i>
+<h3>A working executive</h3>
+<p>I draw on decisions I’ve made in engineering, real estate and corporate leadership, along with lessons from teaching and nonprofit service.</p>
+</article>
+<article class="card">
+<i class="fa-solid fa-cubes">
+</i>
+<h3>Learning through play</h3>
+<p>In Change Jenga, teams feel the tension of moving one piece at a time. Humor helps people talk openly about what could wobble in their own organization.</p>
+</article>
+<article class="card">
+<i class="fa-regular fa-compass">
+</i>
+<h3>Room for honesty</h3>
+<p>I share my setbacks first. Then we practice listening, identifying who’s affected by a decision and planning the next conversation.</p>
+</article>
+</div>
+<article class="card practice">
+<small>Inside DAS Estates</small>
+<h3>How do you give someone their first project to lead?</h3>
+<p>At DAS Estates, I work on both sides of that question. Aspiring project managers need a chance to practice. The people trusting them with a client need a clear way to track progress.</p>
+<div class="examples">
+<div>
+<strong>DAS PM Launchpad</strong>
+<p>Aspiring project managers gain experience on real projects that support community and organizational needs.</p>
+</div>
+<div>
+<strong>DASPlan</strong>
+<p>Teams break client onboarding into milestones so everyone can see what happens next and when to check in.</p>
+</div>
+</div>
+<div class="actions">
+<a class="btn" href="#contact" id="projectSession">Discuss a team workshop ↗</a>
+<a class="link" href="https://dasestatesllc.com/" target="_blank" rel="noopener">Explore DAS Estates ↗</a>
+</div>
+</article>
+<h3 class="sub">Selected speaking <em>engagements</em>
+</h3>
+<ul class="events">
+<li>
+<b>Nov 2026</b>
+<div>LARC<span>Keynote · 125 attendees</span>
+</div>
+</li>
+<li>
+<b>Sept 2026</b>
+<div>Project Management Institute · Great Lakes Chapter<span>Professional Development Day keynote · Michigan</span>
+</div>
+</li>
+<li>
+<b>2026</b>
+<div>NSBE Los Angeles Professionals<span>Fall Regional Convention</span>
+</div>
+</li>
+<li>
+<b>2021–2025</b>
+<div>Alpha Phi Alpha Fraternity, Inc.<span>Western Region Convention</span>
+</div>
+</li>
+<li>
+<b>2023</b>
+<div>NAACP<span>Executive Retreat · Portland, Oregon</span>
+</div>
+</li>
+<li>
+<b>2023</b>
+<div>University of Southern California<span>
+</span>
+</div>
+</li>
+<li>
+<b>2022</b>
+<div>California State University, Los Angeles<span>
+</span>
+</div>
+</li>
+<li>
+<b>2019</b>
+<div>Ortega Career Counseling<span>
+</span>
+</div>
+</li>
+</ul>
+<h3 class="sub">Mentorship &amp; <em>media</em>
+</h3>
+<div class="grid press">
+<a class="card" href="https://therealgoalsetter.com/news/f/nsbe-pro-la-appoints-sean-allen-as-mentorship-program-ambassador" target="_blank" rel="noopener">
+<small>NSBE Los Angeles Professionals</small>
+<h3>Mentorship Program Ambassador</h3>
+<p>NSBE Los Angeles Professionals appointed me as its Mentorship Program Ambassador. The role continues work I started in college, helping others pursue their professional goals.</p>
+<span class="link">Read the announcement ↗</span>
+</a>
+<a class="card" href="https://www.businessinsider.com/debt-payoff-wealth-real-estate-property-investor-financial-independence-fire-2022-5" target="_blank" rel="noopener">
+<small>Business Insider · 2022</small>
+<h3>Building wealth through real estate</h3>
+<p>I spoke with Business Insider about managing a property in college, paying off debt and building a real estate portfolio on the path to financial independence.</p>
+<span class="link">Read the Business Insider profile ↗</span>
+</a>
+</div>
+<a class="btn" href="#contact">Invite Sean to Speak ↗</a>
+</section>
+<section id="voices" aria-label="Testimonials">
+<img class="room" width="1365" height="2047" loading="lazy" alt="Sean M. Allen speaking into a microphone among seated attendees" src="018A8324.jpg">
+<div class="quotes">
+<small>Testimonials</small>
+<div class="swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<p style="margin:20px auto 0">Mentorship kickoff</p>
+<blockquote cite="https://therealgoalsetter.com/news/f/nsbe-pro-la-appoints-sean-allen-as-mentorship-program-ambassador">“Sean is young, vibrant, captivating, and was extremely vulnerable at the kickoff meeting.”</blockquote>
+<strong>Tynesha Bonds</strong>
+<br>Program Chair · NSBE Los Angeles Professionals<br>
+<a class="link" href="https://therealgoalsetter.com/news/f/nsbe-pro-la-appoints-sean-allen-as-mentorship-program-ambassador" target="_blank" rel="noopener">Read the original ↗</a>
+</div>
+<div class="swiper-slide" inert>
+<p style="margin:20px auto 0">One-on-one coaching</p>
+<blockquote cite="https://therealgoalsetter.com/reviews">“We met one-on-one developing my public speaking skills as well as career and goal planning.”</blockquote>
+<strong>Ed</strong>
+<br>Long Beach, CA<br>
+<a class="link" href="https://therealgoalsetter.com/reviews" target="_blank" rel="noopener">Read the original ↗</a>
+</div>
+<div class="swiper-slide" inert>
+<p style="margin:20px auto 0">AI and change management</p>
+<blockquote cite="https://therealgoalsetter.com/news/f/nsbe-pro-la-appoints-sean-allen-as-mentorship-program-ambassador">“…strategic planning and innovation that’s been very integral to our success”</blockquote>
+<strong>Jason J. Dorsette</strong>
+<br>President · NAACP Linn Benton Chapter<br>
+<a class="link" href="https://therealgoalsetter.com/news/f/nsbe-pro-la-appoints-sean-allen-as-mentorship-program-ambassador" target="_blank" rel="noopener">Read the original ↗</a>
+</div>
+</div>
+</div>
+<button class="round" aria-label="Previous testimonial">←</button>
+<button class="round" aria-label="Next testimonial">→</button>
+</div>
+</section>
+<section id="gallery">
+<small>On stage</small>
+<h2>From lunch &amp; learn<br>to the <em>keynote stage.</em>
+</h2>
+<img class="auditorium" loading="lazy" width="2047" height="1365" alt="Sean M. Allen seen from behind, arms extended as he addresses the auditorium audience" src="Sean_EXPGPS_59.jpg">
+<div class="grid" id="posters">
+</div>
+</section>
+<dialog>
+<button class="round" style="float:right" aria-label="Close">×</button>
+<small>
+</small>
+<h3>
+</h3>
+<p>
+</p>
+<a class="btn" href="#contact">Invite Sean ↗</a>
+</dialog>
+<section id="contact" class="split">
+<div>
+<small>Booking &amp; inquiries</small>
+<h2>Let’s plan your <em>event.</em>
+</h2>
+<p>Share your audience and goals, or choose a time for a 30-minute discovery call.</p>
+<a class="btn" href="https://calendly.com/therealgoalsetter/30mingoals" target="_blank" rel="noopener">Schedule a Discovery Call ↗</a>
+<p>
+<a href="mailto:sean@therealgoalsetter.com">sean@therealgoalsetter.com</a>
+<br>
+<a href="tel:+17327788080">(732) 778-8080</a>
+</p>
+<div class="social">
+<a href="https://www.linkedin.com/in/seanmallenpmp">
+<i class="fa-brands fa-linkedin">
+</i>LinkedIn</a>
+<a href="https://www.tiktok.com/@seantherealgoalsetter">
+<i class="fa-brands fa-tiktok">
+</i>TikTok</a>
+</div>
+</div>
+<form>
+<label>Name *<input name="Name" required autocomplete="name">
+</label>
+<label>Organization<input name="Organization">
+</label>
+<label>Email *<input type="email" name="Email" required>
+</label>
+<label>Phone<input name="Phone" type="tel">
+</label>
+<label class="wide">Engagement *<select name="Engagement" required>
+<option value="">Choose a service</option>
+</select>
+</label>
+<label>Event name<input name="Event">
+</label>
+<label>Preferred date<input name="Date" type="date">
+</label>
+<label>Location or virtual format<input name="Location">
+</label>
+<label>Audience size<input name="Audience" type="number" min="1">
+</label>
+<label class="wide">Estimated budget<input name="Budget">
+</label>
+<label class="wide">Desired outcomes<textarea name="Goals" maxlength="450">
+</textarea>
+</label>
+<label class="wide">Additional information<textarea name="Notes" maxlength="350">
+</textarea>
+</label>
+<button class="btn wide">Prepare Inquiry Email ↗</button>
+<p class="wide" role="status">* Required. Review and send the draft in your email app.</p>
+<button class="link wide" type="button" id="copy">Copy details for webmail</button>
+</form>
+</section>
+</main>
+<footer>
+<a href="#home" class="brand">
+<span class="mark">SA</span> SEAN M. ALLEN</a>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Book Sean</a>
+</div>
+<div id="socials">
+</div>© 2026 The Real Goalsetter</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js">
+</script>
+
+<script>
+
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#socials').innerHTML=$('.social').innerHTML;
+const services=[
+['Keynote Speaking','Build a summit around a question your audience faces. What do you do when a career you counted on ends? Explore reinvention through my transition into ownership.'],
+['Interactive Leadership Workshops','Use Change Jenga and stakeholder mapping to test a change initiative and draft a communication plan with your team.'],
+['Executive & Emerging Leader Coaching','Practice delegation, feedback and influence in one-on-one or group sessions built around a real leadership challenge.'],
+['Entrepreneurship Consulting','Explore acquisition as a path to ownership. Clarify your goals, the role you want to play and your priorities for the first 90 days.'],
+['Strategic Business Consulting','Trace a stalled project from decision to delivery. Identify bottlenecks, assign owners and establish a rhythm for checking progress.'],
+['AI & the Future of Leadership','Bring a task your team wants to automate. Decide where AI can save time and where people need to exercise judgment.'],
+['Panel Moderation & Event Facilitation','Turn your summit theme into focused panel questions, audience discussion and a closing round of commitments.']];
+services.forEach(([title,desc],i)=>{
+$('select').add(new Option(title,title));
+$('#offers').insertAdjacentHTML('beforeend','<article class="card"><small>0'+(i+1)+'</small><h3>'+title+'</h3><p>'+desc+'</p><a href="#contact">Inquire about this service ↗</a></article>');
+$('#offers').lastChild.querySelector('a').onclick=()=>$('select').value=title});
+$('#projectSession').onclick=()=>{$('select').value='Interactive Leadership Workshops'};
+const d=$('dialog');
+[['February 2023','PMI Great Lakes','Virtual Lunch & Learn','Two virtual Lunch & Learn invitations began my relationship with the PMI Great Lakes chapter.'],['September 2026','PMI Great Lakes','Professional Development Day','Three years after those virtual sessions, the chapter invited me back to keynote Professional Development Day. My focus was the human advantage in an AI-driven workplace.'],['November 2026','LARC','Keynote · 125 attendees','I delivered a keynote to 125 attendees at LARC in November 2026.']].forEach(([date,name,title,desc])=>{
+let b=document.createElement('button');b.className='card poster';b.innerHTML='<small>'+date+'</small><strong>'+name+'</strong><span>'+title+' ↗</span>';b.onclick=()=>{d.querySelector('small').textContent=date;d.querySelector('h3').textContent=name;d.querySelector('p').textContent=desc;d.showModal()};$('#posters').append(b)});
+d.onclick=e=>{if(e.target.closest('button,a'))d.close()};
+$('.menu').onclick=()=>$('.menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));$('nav').onclick=()=>{if($('nav').classList.contains('open'))$('.menu').click()};
+onscroll=()=>all('nav a').forEach(a=>{let r=$(a.hash).getBoundingClientRect();a.classList.toggle('active',r.top<=130&&r.bottom>130)});
+let sw=window.Swiper?new Swiper('.swiper',{speed:reduce?0:450,rewind:true}):null,k=0;
+function focusSlide(i){all('#voices .swiper-slide').forEach((slide,j)=>slide.inert=i!==j)}
+if(sw)sw.on('slideChange',()=>focusSlide(sw.activeIndex));
+all('#voices button').forEach((b,i)=>b.onclick=()=>{if(sw)i?sw.slideNext():sw.slidePrev();else $('.swiper-wrapper').style.transform='translateX(-'+(k=(k+(i?1:2))%3)*100+'%)';if(!sw)focusSlide(k)});
+const form=$('form'),body=()=>Array.from(new FormData(form),([a,b])=>a+': '+b).join('\r\n'),statusText=$('[role=status]');
+form.onsubmit=e=>{e.preventDefault();location.href='mailto:sean@therealgoalsetter.com?subject='+encodeURIComponent('Inquiry – '+$('select').value)+'&body='+encodeURIComponent(body());statusText.textContent='Send the draft in your email app. If it didn’t open, copy the details and email sean@therealgoalsetter.com.'};
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(body());statusText.textContent='Copied. Paste into an email to sean@therealgoalsetter.com.'}catch{let t=document.createElement('textarea');t.value=body();statusText.replaceChildren(t);t.select()}};
+if(!reduce){
+let t=$('#type'),s=t.textContent,n=0;t.textContent='';let timer=setInterval(()=>{t.textContent=s.slice(0,++n);if(n===s.length)clearInterval(timer)},95);
+let obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){obs.unobserve(e.target);let el=e.target;if(el.classList.contains('num')){let v=el.textContent,start=performance.now();function count(now){let p=Math.min(1,(now-start)/1050);el.textContent=Math.round(parseInt(v)*p)+(v.includes('+')?'+':'');if(p<1)requestAnimationFrame(count)}requestAnimationFrame(count)}else el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:550})}}));all('.num,.card').forEach(el=>obs.observe(el))}
+</script>
+</body></html>
